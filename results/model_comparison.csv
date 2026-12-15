@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall
+KNN,90.1,95.66,88.7
+Decision Tree,100.0,100.0,100.0
+Random Forest,100.0,100.0,100.0
